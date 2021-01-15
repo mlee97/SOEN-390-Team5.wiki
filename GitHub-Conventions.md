@@ -116,6 +116,8 @@ In short:
 - At the end of each sprint, the develop branch will be merged to master.
 
 ### Notes
+The person who opened a PR should also be the person to merge the PR.
+
 As you are working on your feature or fix, stay up to date with the develop branch with `git pull --rebase.`
 
 When your branch is ready for a merge, then clean up your commits with `git rebase -i`. Then, open a pull request to be reviewed.
