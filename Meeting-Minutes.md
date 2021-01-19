@@ -1,1 +1,1 @@
-# Meeting 1: [Date TBD]
+# Meeting 1: [Thursday, January 21 @5-6pm]
