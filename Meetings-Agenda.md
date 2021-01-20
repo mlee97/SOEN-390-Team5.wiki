@@ -4,5 +4,5 @@
 - How we will divide tasks and keep track of which member is working on which task (ZenHub vs GitHub Project?)
 - GitHub workflow and conventions 
 - Decide on a scrum master?
-
+- What are the templates in the drive for? Are we supposed to fill them all in? Ask TA?
   
