@@ -18,3 +18,4 @@
 **To do for next meeting**
 - Research technologies/frameworks so we can discuss next meeting and decide on which technologies/frameworks to use.
 - Brainstorm user stories in [user stories draft google doc](https://docs.google.com/document/d/1thhdczjUavIwQr_T9JpC6xEIC3bSgFELmIODwx9u8QQ/edit?usp=sharing).
+- Separate tasks (think about the ones you prefer to work on).
