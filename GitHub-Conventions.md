@@ -100,6 +100,8 @@ Example:
 feat(issue-1): brief description
 ```
 
+***Note: The person who creates the PR should also be the person to merge their PR.**
+
 # 4. Workflow
 
 ### Gitflow Workflow
