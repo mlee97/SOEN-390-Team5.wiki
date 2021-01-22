@@ -9,4 +9,5 @@
 # Meeting 2: [Monday, January 25 @11:30am-12:30pm]
 - [ ] Decide on technology.
 - [ ] Have task separated.
+- [ ] GitHub project tutorial.
  
