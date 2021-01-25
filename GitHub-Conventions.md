@@ -28,6 +28,7 @@ hotfix              Hot fix to be merged quickly
 chore               Cleaning up / organizing code; chores!
 docs                When adding or modifying documentation
 refactor            Working on refactoring, no new code
+task                Working on task
 tests               When added tests or correcting tests
 junk                Throwaway branch created to experiment
 ```
