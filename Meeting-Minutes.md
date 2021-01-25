@@ -24,7 +24,7 @@
 - Overviewed and agreed on the user stories.
 - Decided on framework: Laravel.
   - Daniel will send documentations to help us get started.
-- Divided the deliverable issues. Assign yourself to more if you want.
+- Divided the deliverable issues amongst ourselves. Assign yourself to more if you want.
 
 **To do for next meeting:**
 - Have half of our documents done.
