@@ -23,6 +23,7 @@
 # Meeting 2: [Monday, January 25 @11:30am-12:30pm]
 - Overviewed and agreed on the user stories.
 - Decided on framework: Laravel.
+  - Daniel will send documentations to help us get started.
 
 **To do for next meeting:**
 - Have half of our documents done.
