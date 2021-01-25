@@ -20,7 +20,7 @@
 - Brainstorm user stories in [user stories draft google doc](https://docs.google.com/document/d/1thhdczjUavIwQr_T9JpC6xEIC3bSgFELmIODwx9u8QQ/edit?usp=sharing).
 - Separate tasks (think about the ones you prefer to work on).
 
-# Meeting 2: [Monday, January 25 @11:30am-12:30pm]
+# Meeting 2: [Monday, January 25 @11:30am-1:30pm]
 - Overviewed and agreed on the user stories.
 - Decided on framework: Laravel.
   - Daniel will send documentations to help us get started.
