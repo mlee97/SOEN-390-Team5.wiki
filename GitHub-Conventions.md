@@ -24,7 +24,6 @@ Examples of tokens
 ```
 feat                Feature I'm adding or expanding
 bugfix              Bug fix or experiment
-hotfix              Hot fix to be merged quickly
 chore               Cleaning up / organizing code; chores!
 docs                When adding or modifying documentation
 refactor            Working on refactoring, no new code
