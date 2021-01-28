@@ -28,3 +28,27 @@
 
 **To do for next meeting:**
 - Have half of our documents done.
+
+# Meeting 3: [Thursday, January 28 @5-6pm with TA]
+User stories:
+- Only user level, no system level.
+- It doesn't matter who the "as a ___" is. What matters is what's after (ie. I want to___, so that____).
+- We need an audit trail, so we should be more "aggressive" with the login.
+
+Mocking UI:
+- Means you can just draw it;
+- Have some plan of how it will look like.
+
+Running prototype:
+- We choose what we want to implement.
+- We can just have 1 model, 1 view, 1 controller and we will have points for UI prototypes and running prototype.
+- We can just do UI too and no real running functionality.
+
+Docker:
+- Purpose is just to allow TA to be able to run the software if he wants to.
+
+Acceptance tests:
+- We have to make our excel file.
+- It's probably just a simple checklist.
+- No template.
+- TA will take a note. Will get to us?
