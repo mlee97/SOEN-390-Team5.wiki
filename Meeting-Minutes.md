@@ -32,7 +32,7 @@
 # Meeting 3: [Thursday, January 28 @5-6pm with TA]
 **User stories:**
 - Only user level, no system level.
-- It doesn't matter who the "as a ___" is. What matters is what's after (ie. I want to___, so that____).
+- It doesn't matter who the "as a [blank]" is. What matters is what's after (ie. I want to [blank], so that [blank]).
 - We need an audit trail, so we should be more "aggressive" with the login.
 
 **Mocking UI:**
