@@ -12,3 +12,10 @@
 - [x] Present issue templates.
 - [x] GitHub project tutorial.
  
+# Meeting 3: [Thursday, January 28 @5-6pm with TA]
+- [x] Go through user stories with TA
+- [x] Ask questions
+
+# Meeting 4: [Monday, February 1st @11:30am-12:30pm]
+- [ ] Everyone present what they did so that the team is on the same page.
+- [ ] Start release plan.
