@@ -52,3 +52,5 @@
 - It's probably just a simple checklist.
 - No template.
 - TA will take a note. Will get to us?
+
+# Meeting 4: [Monday, February 1st @11:30am-12:30pm]
