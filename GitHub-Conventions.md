@@ -1,14 +1,16 @@
 # 1. Branch Naming
-
+**Understanding branches:**
 * Should be short, but descriptive
 * Delete branches after they have merged
-* Branch names should always be lowercase
-* Only use hyphens (-) to separate words, not camelCase, nor snake_case.
 * Branches should be short-lived; when a large amount of code is opened for a PR, the code review can be tedious.
 
 <br  />
 
-Branches should start with a token, followed by the issue #, followed by a brief description.
+**Format:**
+* Branches should start with a token, followed by the issue #, followed by a brief description.
+* Only use hyphens (-) to separate words, not camelCase, nor snake_case.
+* Branch names should always be lowercase
+
 <br  />
 
 When more than one person is working on the same feature, we may add the person's name at the end as such:
@@ -53,17 +55,20 @@ git branch --list "feat/*"
 <br  />
 
 # 2. Conventional Commits
-
+**Understanding commits:**
 * A commit is one single logical change. Don't commit several logical changes, it ends up being harder to follow and understand.
-* Use the interactive text editor to write meaningful commits `git commit` (omitting the -m).
-* Commit often and early, but push less frequently (only when you're sure).
+* You can ommit the "message" part of the commit if your title is descriptive enough.
+* Commit OFTEN and early, but push less frequently (only when you're sure).
 
-### Messages
-Follow [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
+<br>
 
+**Format:**
 * Always lowercase
-* Add a type at the beginning and include the references to the issues at the end
-* Types possible:
+* Add a type at the beginning and include the issues # at the end
+
+<br>
+
+**Types possible:**
  
 ```
 feat    feature
