@@ -57,7 +57,7 @@
 
 | Task | Assignee|
 |----------------------------------------|---------|
-|Make release plan excel template (maybe??)|Celia|
+|Make release plan excel template|Celia|
 |Look into acceptance tests|Celia and Kelvin|
 |Look into version control for github| Michael|
 |Fill in the release plan template|Pasha|
