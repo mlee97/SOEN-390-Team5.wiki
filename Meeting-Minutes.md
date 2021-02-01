@@ -53,4 +53,16 @@
 - No template.
 - TA will take a note. Will get to us?
 
-# Meeting 4: [Monday, February 1st @11:30am-12:30pm]
+# Meeting 4: [Monday, February 1st @11:30am-1:30pm]
+
+| Task | Assignee|
+|----------------------------------------|---------|
+|Make release plan excel template (maybe??)|Celia|
+|Look into acceptance tests|Celia and Kelvin|
+|Look into version control for github| Michael|
+|Fill in the release plan template|Pasha|
+|Look into Docker|Pira|
+|Finish UI|Pira|
+|Look into PHP unit|Daniel|
+|Relook the risk assessment doc|Armando|
+|Finish the SAD doc|Shah and Julien|
