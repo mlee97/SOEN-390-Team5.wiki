@@ -16,6 +16,7 @@
 - [x] Go through user stories with TA
 - [x] Ask questions
 
-# Meeting 4: [Monday, February 1st @11:30am-12:30pm]
-- [ ] Everyone present what they did so that the team is on the same page.
-- [ ] Start release plan.
+# Meeting 4: [Monday, February 1st @11:30am-1:30pm]
+- [x] Everyone present what they did so that the team is on the same page.
+- [x] Start release plan.
+- [x] Delegate task.
