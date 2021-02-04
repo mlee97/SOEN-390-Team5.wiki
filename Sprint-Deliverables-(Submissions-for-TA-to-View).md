@@ -1,6 +1,6 @@
 # Sprint 1
 
-Link to our google drive folder containing **all** documents to submit for sprint 1:
+Link to our google drive folder containing **all** documents to submit for sprint 1 (with timestamp):
 | | Link |
 |----------------------------------------|---------|
 |Sprint 1 Google Drive|[Sprint 1 Final (For Submission) Google Drive Folder](https://drive.google.com/drive/folders/1maT71NpxmyamBgGnvPvGPWA_BgHFKy1I?usp=sharing)|
