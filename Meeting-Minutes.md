@@ -67,3 +67,13 @@
 |Relook the risk assessment doc|Armando|
 |Finish the SAD doc|Shah and Julien|
 |Help finish the SAD diagram|Pasha|
+
+# Demo 1: [Thursday, February 4 @5-6pm]
+
+**What we need to add:**
+1. Someone who keeps track of material shortage (not production team, because they only know about shortage as they produce bikes)
+2. Someone needs to buy ("customer" type)
+3. In order for the accountant to get payment information, they should get it from someone like sales person or another role
+
+**Note:**
+TA does not care about aesthetic, cares more about performances
