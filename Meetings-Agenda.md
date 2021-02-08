@@ -20,3 +20,7 @@
 - [x] Everyone present what they did so that the team is on the same page.
 - [x] Start release plan.
 - [x] Delegate task.
+
+# Meeting 5: [Monday, February 8 @11:30am-1:30pm]
+- [ ] Clarify ERP system roles (eg. Manufacturer worker, production team, etc).
+- [ ] User story task division (ie. Who will code which user story).
