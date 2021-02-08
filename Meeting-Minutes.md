@@ -79,3 +79,9 @@
 TA does not care about aesthetic, cares more about performances
 
 # Meeting 5: [Monday, February 8 @11:30am-1:30pm]
+- Reviewed the types of roles.
+- Divided the user stories into tasks.
+
+**To do (Celia):**
+- Create the user story issues on GitHub.
+- Update the release plan user story numbering.
