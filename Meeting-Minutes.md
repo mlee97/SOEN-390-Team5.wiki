@@ -77,3 +77,5 @@
 
 **Note:**
 TA does not care about aesthetic, cares more about performances
+
+# Meeting 5: [Monday, February 8 @11:30am-1:30pm]
