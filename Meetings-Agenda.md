@@ -22,5 +22,5 @@
 - [x] Delegate task.
 
 # Meeting 5: [Monday, February 8 @11:30am-1:30pm]
-- [ ] Clarify ERP system roles (eg. Manufacturer worker, production team, etc).
-- [ ] User story task division (ie. Who will code which user story).
+- [x] Clarify ERP system roles (eg. Manufacturer worker, production team, etc).
+- [x] User story task division (ie. Who will code which user story).
