@@ -88,3 +88,7 @@ TA does not care about aesthetic, cares more about performances
 - Update the release plan user story numbering.
 
 Note: Will need to update the SAD diagram to reflect the types of users.
+
+# Meeting 6: [Monday, February 8 @11:30am-12pm]
+- Shah presented his production UI (issue 40).
+- Pira presented his log system.
