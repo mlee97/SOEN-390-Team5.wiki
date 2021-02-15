@@ -24,3 +24,6 @@
 # Meeting 5: [Monday, February 8 @11:30am-1:30pm]
 - [x] Clarify ERP system roles (eg. Manufacturer worker, production team, etc).
 - [x] User story task division (ie. Who will code which user story).
+
+# Meeting 6: [Monday, February 15 @11:30am-12pm]
+- [x] Touch base 
