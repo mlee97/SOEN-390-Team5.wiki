@@ -26,4 +26,7 @@
 - [x] User story task division (ie. Who will code which user story).
 
 # Meeting 6: [Monday, February 15 @11:30am-12pm]
-- [x] Touch base 
+- [x] Touch base .
+
+# Meeting 7: [Thursday, January 28 @7-8pm with TA]
+- [ ] Clarify Sprint 1 grading.
