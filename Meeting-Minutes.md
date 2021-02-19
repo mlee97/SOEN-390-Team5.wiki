@@ -92,3 +92,29 @@ Note: Will need to update the SAD diagram to reflect the types of users.
 # Meeting 6: [Monday, February 8 @11:30am-12pm]
 - Shah presented his production UI (issue 40).
 - Pira presented his log system.
+
+# Meeting 7: [Thursday, February 18 @7-8pm with TA]
+**Discussion about Sprint 1 grading:**
+- User story backlog (-1pt):
+  - We should have covered all departments. 
+  - Did not take off points for the look.
+
+- SAD (-1pt):
+  - We lost points because our SAD and release plan were not consistent with each other. "The component diagram does not reflect the features in your release plan."
+
+- Prototype (-2pt):
+  - We did not lose 2 points, in the GitHub grading, he deducted marks in the wrong row. He wanted to deduct marks for testing plan.
+
+- Testing plan:
+  - No conclusion.
+
+- Sprint 1 grade: 16/20
+
+**For Sprint 2:**
+- We should fill in the gaps from Sprint 1 (take what he told us in slack and complete them) and do the equivalent amount of work for Sprint 2.
+- He's grading more on consistency throughout all our documents. And not on the number of features.
+- Pay attention to code quality!
+- If we did not update some documents, we should include it in our submission but specify we did not update anything.
+- Testing report:
+  - List the test and what they do + Code coverage.
+  - Checkout testing plan template in Sprint 1 folder. There are a lot of details in there but not all of them are necessary, but the “big bulks” should be included. (We can choose what to include from the details). The big bulks are the SECTIONS, the bullet points in them are the details.
