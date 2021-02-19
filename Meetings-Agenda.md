@@ -28,5 +28,5 @@
 # Meeting 6: [Monday, February 15 @11:30am-12pm]
 - [x] Touch base .
 
-# Meeting 7: [Thursday, January 28 @7-8pm with TA]
-- [ ] Clarify Sprint 1 grading.
+# Meeting 7: [Thursday, February 18 @7-8pm with TA]
+- [x] Clarify Sprint 1 grading.
