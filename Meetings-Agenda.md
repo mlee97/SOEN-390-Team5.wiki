@@ -30,3 +30,7 @@
 
 # Meeting 7: [Thursday, February 18 @7-8pm with TA]
 - [x] Clarify Sprint 1 grading.
+
+# Meeting 8: [Thursday, February 23 @7-8pm]
+- [x] Go through what everyone has done so far.
+- [x] Divide the reports and remaining tasks.
