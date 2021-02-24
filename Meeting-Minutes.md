@@ -118,3 +118,17 @@ Note: Will need to update the SAD diagram to reflect the types of users.
 - Testing report:
   - List the test and what they do + Code coverage.
   - Checkout testing plan template in Sprint 1 folder. There are a lot of details in there but not all of them are necessary, but the “big bulks” should be included. (We can choose what to include from the details). The big bulks are the SECTIONS, the bullet points in them are the details.
+
+# Meeting 8: [Tuesday, February 23 @7-8pm]
+| Task | Assignee|
+|----------------------------------------|---------|
+|Create a template for bug fixing report|Celia|
+|Populate the bug fixing report|Everyone|
+|Release plan|Celia|
+|UI modeling of Sprint #3| Pasha|
+|Update SAD|Shah and Julien|
+|Update USB|Daniel and Armando|
+|Update risk management plan|Michael, Armando and Kelvin|
+|Update testing plan|Daniel and Armando|
+|Update acceptance test|Daniel and Armando|
+|Unit test|Those who did their own code, should do the unit test for it|
