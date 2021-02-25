@@ -36,6 +36,6 @@ Below are individual links to every document in that folder for easier access:
 |Software architecture document (SAD)|[Software Architecture Document](https://drive.google.com/file/d/1zArQ9qqzCGVupecT76ozB2HfurCf2iyA/view?usp=sharing)|
 |Risk assessment & risk management plan (RMP)|[Risk Management Plan](https://drive.google.com/file/d/1GByj3vrT187uwu4WNPxnXwDEGOQKcCBh/view?usp=sharing)|
 |UI prototypes for Sprint #3 user stories|[UI prototype](https://drive.google.com/file/d/1tJTkAZuY3EyMIpe0hcVtvF8JgqZxXpS4/view?usp=sharing)|
-|Testing plan|[Basic Testing PLan](https://drive.google.com/file/d/1YD8vvvH9ntus0SrO3pmZVEO7J3Effy75/view?usp=sharing)|
-|Bug report||
-|Testing report||
+|Testing plan|[Basic Testing Plan](https://drive.google.com/file/d/1YD8vvvH9ntus0SrO3pmZVEO7J3Effy75/view?usp=sharing)|
+|Bug report|[Bug report](https://docs.google.com/spreadsheets/d/1JmgJtYzB-tgX2tqXiLQW6oJcu8VLZcIUsGt7s8mvQdU/edit?usp=sharing)|
+|Testing report|[Testing report](https://docs.google.com/spreadsheets/d/1wlIEEeBB8URNmFp09z-VgwImXueyDSkMUEsjjBSwCEw/edit?usp=sharing)|
