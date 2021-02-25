@@ -17,3 +17,25 @@ Below are individual links to every document in that folder for easier access:
 |Risk assessment & risk management plan (RMP)|[Risk Management Plan](https://drive.google.com/file/d/1ulfpNsB8Mn5YrjU5pDXkQ7Dwj1hfrEAD/view?usp=sharing)|
 |UI prototypes for Sprint #2 user stories|[UI Mockup for Sprint 2](https://drive.google.com/file/d/1WQPEIgv_k6s7wiixFH51FI8eetvYX-Kw/view?usp=sharing)|
 |Testing plan|[Testing Plan](https://drive.google.com/file/d/1h37JpZ4OEl4VlKiNoH61IiMX8wiFxw_S/view?usp=sharing)|
+
+# Sprint 2
+
+Link to our google drive folder containing **all** documents to submit for sprint 2 (with timestamp):
+| | Link |
+|----------------------------------------|---------|
+|Sprint 2 Google Drive|[Sprint 2 Final (For Submission)](https://drive.google.com/drive/folders/1kBQY6qK9dF6-Md8peMEmyMFjXqDTxWr4?usp=sharing)|
+
+<br>
+
+Below are individual links to every document in that folder for easier access:
+
+| Deliverable | Link |
+|----------------------------------------|---------|
+|User story backlog|[User Story Backlog](https://drive.google.com/file/d/1-rU__ilXfQpoYXIaw47VgWC4saBBpA-g/view?usp=sharing)|
+|Release plan + Acceptance test|[Release Plan + Acceptance test](https://docs.google.com/spreadsheets/d/1NK7VIPJvdEkdINrZEjSYzF9Fvy3n-_O44fpKSKMupLU/edit?usp=sharing)|
+|Software architecture document (SAD)|[Software Architecture Document](https://drive.google.com/file/d/1zArQ9qqzCGVupecT76ozB2HfurCf2iyA/view?usp=sharing)|
+|Risk assessment & risk management plan (RMP)|[Risk Management Plan](https://drive.google.com/file/d/1GByj3vrT187uwu4WNPxnXwDEGOQKcCBh/view?usp=sharing)|
+|UI prototypes for Sprint #3 user stories|[UI prototype](https://drive.google.com/file/d/1tJTkAZuY3EyMIpe0hcVtvF8JgqZxXpS4/view?usp=sharing)|
+|Testing plan|[Basic Testing PLan](https://drive.google.com/file/d/1YD8vvvH9ntus0SrO3pmZVEO7J3Effy75/view?usp=sharing)|
+|Bug report||
+|Testing report||
