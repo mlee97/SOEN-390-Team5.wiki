@@ -132,3 +132,25 @@ Note: Will need to update the SAD diagram to reflect the types of users.
 |Update testing plan|Daniel and Armando|
 |Update acceptance test|Daniel and Armando|
 |Unit test|Those who did their own code, should do the unit test for it|
+
+# Demo 2: [Thursday, February 25 @6:30-7:15pm]
+**Critics:**
+- Bug report:
+  - Have more columns (eg. issue #, who found the bug, who fixed the bug, severity of bug, date discovered).
+
+- UI:
+  - Should be more reflective of how the UI will look like.
+  - TA says that he wants to have a better idea of what the running software would look like and says that he can't do that with the prototypes.
+  - Eg. If a view has 3 tables, show 3 tables in the prototype.
+
+- Risk management plan report:
+  - Mitigation plan: Best to have an extra procedure (but we wouldn't lose points for that). We can keep doing what we did.
+
+- Testing report:
+  - For next sprint we should have code coverage and what tool we used for it (add this into the testing report excel).
+
+- Our code:
+  - Our code should have more comments.
+
+- Demoing:
+  - We should be more organized (ie. we should know who's presenting which part).
