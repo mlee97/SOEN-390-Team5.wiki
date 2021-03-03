@@ -154,3 +154,13 @@ Note: Will need to update the SAD diagram to reflect the types of users.
 
 - Demoing:
   - We should be more organized (ie. we should know who's presenting which part).
+
+# Meeting 9: [Wednesday, March 3 @11:30am-1pm]
+**Changes to the inventory page:**
+- The inventory person can no longer edit or add materials/parts. This will be done by the product manager. 
+  - Update the USB to reflect changes.
+  - Will need to remove the "edit" and "add parts/materials" button from the inventory page and move it to the product manager page.
+
+**Tasks:**
+- View the release the plan for individual task division.
+- Update the bug report template (Celia).
