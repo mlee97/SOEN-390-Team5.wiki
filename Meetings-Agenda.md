@@ -35,5 +35,5 @@
 - [x] Go through what everyone has done so far.
 - [x] Divide the reports and remaining tasks.
 
-# Meeting 9: [Wednesday, March 3 @11:30am-12:30pm]
-- [x] Divide task in the release plan.
+# Meeting 9: [Wednesday, March 3 @11:30am-1pm]
+- [x] Divide tasks in the release plan.
