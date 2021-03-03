@@ -34,3 +34,6 @@
 # Meeting 8: [Thursday, February 23 @7-8pm]
 - [x] Go through what everyone has done so far.
 - [x] Divide the reports and remaining tasks.
+
+# Meeting 9: [Wednesday, March 3 @11:30am-12:30pm]
+- [x] Divide task in the release plan.
