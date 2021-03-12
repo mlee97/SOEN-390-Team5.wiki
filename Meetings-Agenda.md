@@ -37,3 +37,6 @@
 
 # Meeting 9: [Wednesday, March 3 @11:30am-1pm]
 - [x] Divide tasks in the release plan.
+
+# Meeting 10: [Friday, March 12 @2:40pm-4pm]
+- [x] Touch base
