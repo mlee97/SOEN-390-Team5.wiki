@@ -164,3 +164,12 @@ Note: Will need to update the SAD diagram to reflect the types of users.
 **Tasks:**
 - View the release the plan for individual task division.
 - Update the bug report template (Celia).
+
+# Meeting 10: [Friday, March 12 @2:40pm-4pm]
+| Task | Assignee|
+|----------------------------------------|---------|
+|Look into static analysis tool for code quality|Pasha Pishdad|
+|Look into code coverage|Julien Xu|
+|Make the relationship tables|Daniel Gauvin|
+
+**Goal:** Have the coding finished by Monday, March 15
