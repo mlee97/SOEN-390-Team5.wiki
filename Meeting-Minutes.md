@@ -173,3 +173,30 @@ Note: Will need to update the SAD diagram to reflect the types of users.
 |Make the relationship tables|Daniel Gauvin|
 
 **Goal:** Have the coding finished by Monday, March 15
+
+# Meeting 11: [Monday, March 15 @11:30am-12:30pm]
+**Code coverage:**
+- Julien used xdebug.
+- Was able to generate a report but it all came out as 0%.
+
+**Static analysis tool:**
+- Pasha used/looked into php code snifer and php mess detector.
+- Wasn't able to get it work properly.
+- Pira will help him look into it. Possibly Larastan.
+
+**Coding updates:**
+- Michael, Shah, Kelvin are done with most of their coding part.
+- Michael is missing some tests.
+- Kelvin is missing some user authentication to add.
+- The rest are not quite done.
+
+**Task distribution:**
+| Task | Assignee|
+|----------------------------------------|---------|
+|Risk management plan|Armando Mancino|
+|Basic testing plan|Armando Mancino|
+|Acceptance tests document|Armando Mancino|
+|Look into making a test for changing machine status|Armando Mancino|
+|UI prototypes|Michael|
+|Add more details in our README|Kelvin|
+|SAD|Shah|
