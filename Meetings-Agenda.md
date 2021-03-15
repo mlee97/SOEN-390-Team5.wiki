@@ -2,7 +2,7 @@
 - [x] Overview of what the project is about (user stories, how to assign story points - fibonacci sequence?)
 - [x] Get to know each other (ie. strengths and weaknesses; frontend/backend/fullstack; languages, technologies, frameworks familiar with; etc.)
 - [x] How we will divide tasks and keep track of which member is working on which task (ZenHub vs GitHub Project?)
-- [x] GitHub workflow and conventions 
+- [x] GitHub workflow and conventions.
 - [x] Decide on a scrum master?
 - [x] What are the templates in the drive for? Are we supposed to fill them all in? Ask TA?
 
@@ -13,8 +13,8 @@
 - [x] GitHub project tutorial.
  
 # Meeting 3: [Thursday, January 28 @5-6pm with TA]
-- [x] Go through user stories with TA
-- [x] Ask questions
+- [x] Go through user stories with TA.
+- [x] Ask questions.
 
 # Meeting 4: [Monday, February 1st @11:30am-1:30pm]
 - [x] Everyone present what they did so that the team is on the same page.
@@ -26,7 +26,7 @@
 - [x] User story task division (ie. Who will code which user story).
 
 # Meeting 6: [Monday, February 15 @11:30am-12pm]
-- [x] Touch base .
+- [x] Touch base.
 
 # Meeting 7: [Thursday, February 18 @7-8pm with TA]
 - [x] Clarify Sprint 1 grading.
@@ -39,4 +39,8 @@
 - [x] Divide tasks in the release plan.
 
 # Meeting 10: [Friday, March 12 @2:40pm-4pm]
-- [x] Touch base
+- [x] Touch base.
+
+# Meeting 11: [Monday, March 15 @11:30am-12pm]
+- [x] Touch base.
+- [x] Divide the reports and remaining tasks.
