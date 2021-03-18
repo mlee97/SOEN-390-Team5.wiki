@@ -201,14 +201,14 @@ Note: Will need to update the SAD diagram to reflect the types of users.
 |Add more details in our README|Kelvin|
 |SAD|Shah|
 
-# Demo 3: [Thursday, March 18 @6:30-7:35pm]
+# Demo 3: [Thursday, March 18 @6:30-7:05pm]
 **Help tool tip:**
 - The TA said it isn't a minimum requirement.
 - Michael pointed out its min req 11 (The system should follow “good” UI principles, like help, tooltips, etc.), but the TA said "help, tooltips" are just examples and are not mandatory.
 
 **Conventions:**
 - He asked about our conventions.
-- Pira showed that we usually name our files and variable using snake case (_) eg. create_sales_table.
+- Pira showed that we usually name our files and variables using snake case (_) eg. create_sales_table.
 - TA asked we should document our coding conventions somewhere (eg. In README).
 
 **Do we need to deploy our system on the cloud**:
