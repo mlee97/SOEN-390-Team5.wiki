@@ -39,3 +39,25 @@ Below are individual links to every document in that folder for easier access:
 |Testing plan|[Basic Testing Plan](https://drive.google.com/file/d/1YD8vvvH9ntus0SrO3pmZVEO7J3Effy75/view?usp=sharing)|
 |Bug report|[Bug Report](https://docs.google.com/spreadsheets/d/1JmgJtYzB-tgX2tqXiLQW6oJcu8VLZcIUsGt7s8mvQdU/edit?usp=sharing)|
 |Testing report|[Testing Report](https://docs.google.com/spreadsheets/d/1wlIEEeBB8URNmFp09z-VgwImXueyDSkMUEsjjBSwCEw/edit?usp=sharing)|
+
+# Sprint 3
+
+Link to our google drive folder containing **all** documents to submit for sprint 3 (with timestamp):
+| | Link |
+|----------------------------------------|---------|
+|Sprint 3 Google Drive|[Sprint 3 Final (For Submission)](https://drive.google.com/drive/folders/1RR_3n2eEVSw_QNW3hVOLx2KA4xureloa?usp=sharing)|
+
+<br>
+
+Below are individual links to every document in that folder for easier access:
+
+| Deliverable | Link |
+|----------------------------------------|---------|
+|User story backlog|[User Story Backlog](https://drive.google.com/file/d/1yWX5B_XAfIjhnebGu40UqFcYOhEEwMLo/view?usp=sharing)|
+|Release plan + Acceptance test|[Release Plan + Acceptance test](https://docs.google.com/spreadsheets/d/1b5HW1sTWUakjshv87WWNa95WoJfZFlwNkkL78cYMa00/edit?usp=sharing)|
+|Software architecture document (SAD)|[Software Architecture Document](https://drive.google.com/file/d/1eqQIztGfb_N6gBqPy5O8FUxFObzTadsD/view?usp=sharing)|
+|Risk assessment & risk management plan (RMP)|[Risk Management Plan](https://drive.google.com/file/d/1CDCfJLFzt4Ro6cMUalyKCExp6xGKviUd/view?usp=sharing)|
+|UI prototypes for Sprint #3 user stories|[UI prototype](https://drive.google.com/file/d/1lMyASSBFy45svMfRC9f3jvLL5oLKhTHJ/view?usp=sharing)|
+|Testing plan|[Basic Testing Plan](https://drive.google.com/file/d/1eZeaLO9XifwQC603ZfOsbQdjGl9PmpjW/view?usp=sharing)|
+|Bug report|[Bug Report](https://docs.google.com/spreadsheets/d/19hDFeaIza6hqU-dPq0g0Ux-i0AWbVjPC_omzVAwNLfk/edit?usp=sharing)|
+|Testing report|[Testing Report](https://docs.google.com/spreadsheets/d/1Tw2jmU19qcoP4-mqQ4UgKJJPk3EWhzOBSTolKXdl-aQ/edit?usp=sharing)|
