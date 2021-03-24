@@ -213,3 +213,17 @@ Note: Will need to update the SAD diagram to reflect the types of users.
 
 **Do we need to deploy our system on the cloud**:
 - Yes.
+
+# Meeting 12: [Wednesday, March 24 @2:45-4pm]
+**Clarification about user types:**
+- The product manager will check at Sales. If they see a new Sale for a bicycle, he will plan the production of that bicycle for the manufacturer worker to build.
+- Removed vendor.
+
+**User stories:**
+- Removed some user stories under "REQUIREMENTS NOT CLASSIFIABLE BY IN MINIMAL REQUIREMENTS (ABOVE)".
+
+**Email system:**
+- Check if we can use real emails (easier) or we need to use fake emails (harder).
+
+**Task division:**
+- Check release plan.
