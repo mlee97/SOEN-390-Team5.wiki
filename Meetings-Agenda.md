@@ -44,3 +44,7 @@
 # Meeting 11: [Monday, March 15 @11:30am-12pm]
 - [x] Touch base.
 - [x] Divide the reports and remaining tasks.
+
+# Meeting 12: [Wednesday, March 24 @2:45-4pm]
+- [x] Divide the tasks in the release plan.
+- [x] Discuss some "TODOs" Pira wrote in the user story backlog.
