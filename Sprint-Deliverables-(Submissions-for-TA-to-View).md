@@ -61,3 +61,26 @@ Below are individual links to every document in that folder for easier access:
 |Testing plan|[Basic Testing Plan](https://drive.google.com/file/d/1eZeaLO9XifwQC603ZfOsbQdjGl9PmpjW/view?usp=sharing)|
 |Bug report|[Bug Report](https://docs.google.com/spreadsheets/d/19hDFeaIza6hqU-dPq0g0Ux-i0AWbVjPC_omzVAwNLfk/edit?usp=sharing)|
 |Testing report|[Testing Report](https://docs.google.com/spreadsheets/d/1Tw2jmU19qcoP4-mqQ4UgKJJPk3EWhzOBSTolKXdl-aQ/edit?usp=sharing)|
+
+# Sprint 4
+
+Link to our google drive folder containing **all** documents to submit for sprint 4 (with timestamp):
+| | Link |
+|----------------------------------------|---------|
+|Sprint 4 Google Drive|[Sprint 4 Final (For Submission)](https://drive.google.com/drive/folders/1fBITg1ztbFRTsbh-djyvnR9z4TFR94kC?usp=sharing)|
+
+<br>
+
+Below are individual links to every document in that folder for easier access:
+
+| Deliverable | Link |
+|----------------------------------------|---------|
+|User story backlog|[User Story Backlog](https://drive.google.com/drive/folders/1fBITg1ztbFRTsbh-djyvnR9z4TFR94kC?usp=sharing)|
+|Release plan + Acceptance test|[Release Plan + Acceptance test](https://docs.google.com/spreadsheets/d/1P7LJ65znj4lv2cDMmzdtoBJYE2rfyJ_6lNUNVmAhehQ/edit?usp=sharing)|
+|Software architecture document (SAD)|[Software Architecture Document](https://drive.google.com/file/d/1DNc-F_p6HM3j5twdXx5wJbo109rXDJxd/view?usp=sharing)|
+|Risk assessment & risk management plan (RMP)|[Risk Management Plan](https://drive.google.com/file/d/1deHq8afspJV3nlVLSU3w6pWxwRB7mFuh/view?usp=sharing)|
+|UI prototypes for Sprint #4 user stories|[UI prototype](https://drive.google.com/file/d/1XG2lHP1wCBbYY3FVCIN8JRBDKevZKjse/view?usp=sharing)|
+|Testing plan|[Basic Testing Plan](https://drive.google.com/file/d/1nM5woerbRbmZk62vJgIwlRQ_gh5eXatD/view?usp=sharing)|
+|Bug report|[Bug Report](https://docs.google.com/spreadsheets/d/1tbS-q2bvbz3joNkYx6MSre50s_UNWSmPASCGnp-uf9U/edit?usp=sharing)|
+|Testing report|[Testing Report](https://docs.google.com/spreadsheets/d/1IfcqMdEuxr4oZL4MLnZGunk3Jhrh_oEJB03Co2sda1Q/edit?usp=sharing)|
+|Quality report|[Quality Report](https://drive.google.com/file/d/1DdWfnuAzlMMrT1vP9YoS7ND-andHfWmW/view?usp=sharing)|
