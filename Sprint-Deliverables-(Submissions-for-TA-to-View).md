@@ -75,7 +75,7 @@ Below are individual links to every document in that folder for easier access:
 
 | Deliverable | Link |
 |----------------------------------------|---------|
-|User story backlog|[User Story Backlog](https://drive.google.com/drive/folders/1fBITg1ztbFRTsbh-djyvnR9z4TFR94kC?usp=sharing)|
+|User story backlog|[User Story Backlog](https://drive.google.com/file/d/1slwZE6ClaofyGgvpzKnsyjeaOnMtvVLM/view?usp=sharing|
 |Release plan + Acceptance test|[Release Plan + Acceptance test](https://docs.google.com/spreadsheets/d/1P7LJ65znj4lv2cDMmzdtoBJYE2rfyJ_6lNUNVmAhehQ/edit?usp=sharing)|
 |Software architecture document (SAD)|[Software Architecture Document](https://drive.google.com/file/d/1DNc-F_p6HM3j5twdXx5wJbo109rXDJxd/view?usp=sharing)|
 |Risk assessment & risk management plan (RMP)|[Risk Management Plan](https://drive.google.com/file/d/1deHq8afspJV3nlVLSU3w6pWxwRB7mFuh/view?usp=sharing)|
